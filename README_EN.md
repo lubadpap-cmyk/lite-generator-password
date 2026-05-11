@@ -77,9 +77,6 @@ A modern web password generator with beautiful dark interface, advanced features
 - Entropy calculation for strength assessment
 - Local history storage (no server transmission)
 
-## 🌟 Screenshots
-
-*Add screenshots of your application here*
 
 ## � Contributing
 
